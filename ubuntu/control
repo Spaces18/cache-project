@@ -1,0 +1,10 @@
+Package: backend-api
+Version: 1.0.0
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: spaces <karataev.steam@gmail.com>
+Depends: adduser
+Description: Go HTTP API for the cache 
+ Provides user records from PostgreSQL over HTTP.
+ 
